@@ -1,0 +1,17 @@
+node_modules/
+frontend/dist/
+backend/data/
+backend/.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+coverage/
